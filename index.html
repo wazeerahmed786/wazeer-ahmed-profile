@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wazeer Ahmad — Senior React Native Developer</title>
+  <meta name="description" content="Wazeer Ahmad, Senior React Native Developer from Lahore. I build cross-platform mobile apps and web products for healthcare, finance, accounting and travel." />
+  <meta property="og:title" content="Wazeer Ahmad — Senior React Native Developer" />
+  <meta property="og:description" content="Cross-platform mobile apps and web products: Synkli, CareAssure, Ventura Travel, Ignite and more." />
+  <meta property="og:image" content="assets/shots/synkli-help.jpg" />
+  <meta name="theme-color" content="#07070d" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%237c3aed'/><stop offset='1' stop-color='%2306b6d4'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='url(%23g)'/><text x='50%' y='58%' font-family='Arial' font-weight='900' font-size='26' fill='white' text-anchor='middle' dominant-baseline='middle'>WA</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">WA</div>
+      <div class="loader-bar"><span></span></div>
+      <div class="loader-count" id="loaderCount">0%</div>
+    </div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Background -->
+  <div class="bg">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+    <div class="grid-overlay"></div>
+    <canvas id="particles"></canvas>
+    <div class="noise"></div>
+  </div>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav-logo"><span class="logo-mark">WA</span><span class="logo-text">wazeer<em>.dev</em></span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="assets/Wazeer-Ahmad-Resume.pdf" download class="btn btn-sm btn-glow magnetic">
+      <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg> Resume
+    </a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-left">
+        <div class="badge reveal"><span class="pulse"></span> Available for new projects</div>
+        <h1 class="hero-title">
+          <span class="line"><span class="word">Hi, I'm</span></span>
+          <span class="line"><span class="word gradient-text">Wazeer Ahmad</span></span>
+        </h1>
+        <div class="hero-role reveal">
+          <span class="mono">&lt;</span><span id="typed"></span><span class="caret">|</span><span class="mono">/&gt;</span>
+        </div>
+        <p class="hero-sub reveal">I build fast, polished <b>cross-platform mobile apps</b> and the web products behind them, for healthcare, finance, accounting and travel teams. 5+ years of shipping with React Native.</p>
+        <div class="hero-cta reveal">
+          <a href="#work" class="btn btn-primary magnetic"><span>View my work</span>
+            <svg viewBox="0 0 24 24"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg></a>
+          <a href="assets/Wazeer-Ahmad-Resume.pdf" download class="btn btn-ghost magnetic">
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg><span>Download resume</span></a>
+        </div>
+        <div class="hero-stats reveal">
+          <div><b class="counter" data-to="5" data-suffix="+">0</b><small>Years building</small></div>
+          <div><b class="counter" data-to="7">0</b><small>Live products</small></div>
+          <div><b class="counter" data-to="3">0</b><small>Companies</small></div>
+        </div>
+      </div>
+
+      <div class="hero-right reveal">
+        <div class="orbit">
+          <div class="ring r1"><span class="planet p-react" title="React Native">
+            <svg viewBox="-11.5 -10.23 23 20.46"><circle r="2.05" fill="#61dafb"/><g stroke="#61dafb" fill="none"><ellipse rx="11" ry="4.2"/><ellipse rx="11" ry="4.2" transform="rotate(60)"/><ellipse rx="11" ry="4.2" transform="rotate(120)"/></g></svg></span></div>
+          <div class="ring r2"><span class="planet p-ts">TS</span></div>
+          <div class="ring r3"><span class="planet p-fire">🔥</span></div>
+          <div class="phone tilt">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="slides" data-autoslide>
+                <img src="assets/apps/synkli-1.jpg" alt="Synkli app screen" />
+                <img src="assets/apps/ventura-1.jpg" alt="Ventura Travel app screen" />
+                <img src="assets/apps/ignite-1.jpg" alt="Ignite app screen" />
+                <img src="assets/apps/synkli-2.jpg" alt="Synkli app screen" />
+              </div>
+            </div>
+          </div>
+          <div class="float-card fc1"><span class="dot g"></span> Build passed <small>iOS · Android</small></div>
+          <div class="float-card fc2"><code>const app = useNative();</code></div>
+          <div class="float-card fc3">⚡ 60 fps <small>smooth UI</small></div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint"><span></span>Scroll</a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>React Native</span><i>✦</i><span>TypeScript</span><i>✦</i><span>Expo</span><i>✦</i><span>Redux</span><i>✦</i><span>React Query</span><i>✦</i><span>GraphQL</span><i>✦</i><span>Firebase</span><i>✦</i><span>REST APIs</span><i>✦</i><span>Bitrise</span><i>✦</i><span>GitHub Actions</span><i>✦</i>
+        <span>React Native</span><i>✦</i><span>TypeScript</span><i>✦</i><span>Expo</span><i>✦</i><span>Redux</span><i>✦</i><span>React Query</span><i>✦</i><span>GraphQL</span><i>✦</i><span>Firebase</span><i>✦</i><span>REST APIs</span><i>✦</i><span>Bitrise</span><i>✦</i><span>GitHub Actions</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="section-head reveal">
+        <span class="eyebrow">01 — About</span>
+        <h2>Building apps people <span class="gradient-text">enjoy using</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm a <b>Senior React Native Developer</b> based in Lahore, Pakistan. I currently lead engineering at <b>The Kalculators</b>, building products like <b>Synkli</b> and <b>CareAssure</b> used by accountants, care providers and businesses across Australia.</p>
+          <p>I care about the parts users feel: fast screens, smooth animations, reliable offline data, and code the next developer can understand. I've worked in compliance-heavy domains such as <b>healthcare, finance and banking</b>, where security and correctness come first.</p>
+          <p>Besides writing code, I mentor junior developers, review code, and run releases end to end, from sprint planning to App Store approval.</p>
+        </div>
+        <div class="about-cards">
+          <div class="glass-card reveal tilt">
+            <div class="ic">📱</div><h4>Cross-platform</h4><p>One codebase for iOS and Android that still feels native on each.</p>
+          </div>
+          <div class="glass-card reveal tilt">
+            <div class="ic">⚡</div><h4>Performance</h4><p>Efficient state with Redux and React Query, smooth lists and fast startup.</p>
+          </div>
+          <div class="glass-card reveal tilt">
+            <div class="ic">🔗</div><h4>API integration</h4><p>REST and GraphQL, validated with Postman and Swagger.</p>
+          </div>
+          <div class="glass-card reveal tilt">
+            <div class="ic">🚀</div><h4>Shipping</h4><p>CI/CD with Bitrise, Jenkins and GitHub Actions, and smooth store releases.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+      <div class="section-head reveal">
+        <span class="eyebrow">02 — Toolkit</span>
+        <h2>The stack I <span class="gradient-text">ship with</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal" style="--c:#61dafb">
+          <h4>Mobile</h4>
+          <div class="bars">
+            <div class="bar"><span>React Native</span><i data-w="95"></i></div>
+            <div class="bar"><span>Expo</span><i data-w="90"></i></div>
+            <div class="bar"><span>React Navigation</span><i data-w="92"></i></div>
+          </div>
+        </div>
+        <div class="skill-card reveal" style="--c:#a78bfa">
+          <h4>State management</h4>
+          <div class="bars">
+            <div class="bar"><span>Redux</span><i data-w="93"></i></div>
+            <div class="bar"><span>React Query</span><i data-w="88"></i></div>
+            <div class="bar"><span>Context API</span><i data-w="92"></i></div>
+          </div>
+        </div>
+        <div class="skill-card reveal" style="--c:#22d3ee">
+          <h4>APIs &amp; data</h4>
+          <div class="bars">
+            <div class="bar"><span>REST / Axios</span><i data-w="95"></i></div>
+            <div class="bar"><span>GraphQL</span><i data-w="82"></i></div>
+            <div class="bar"><span>Firebase / SQLite / Realm</span><i data-w="85"></i></div>
+          </div>
+        </div>
+        <div class="skill-card reveal" style="--c:#f472b6">
+          <h4>Languages &amp; delivery</h4>
+          <div class="bars">
+            <div class="bar"><span>JavaScript / TypeScript</span><i data-w="94"></i></div>
+            <div class="bar"><span>CI/CD (Bitrise, GH Actions)</span><i data-w="80"></i></div>
+            <div class="bar"><span>Agile / Scrum</span><i data-w="90"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section work" id="work">
+      <div class="section-head reveal">
+        <span class="eyebrow">03 — Selected work</span>
+        <h2>Products I've <span class="gradient-text">built &amp; shipped</span></h2>
+      </div>
+
+      <div class="filters reveal" id="filters">
+        <button class="active" data-f="all">All</button>
+        <button data-f="web-backend">Web &amp; Backend</button>
+        <button data-f="web">Web</button>
+        <button data-f="mobile">Mobile apps</button>
+        <span class="filter-glider" id="glider"></span>
+      </div>
+
+      <div class="projects" id="projects">
+        <!-- Web & backend -->
+        <article class="project web-card reveal" data-cat="web-backend">
+          <a href="https://synkli.com.au/" target="_blank" rel="noopener" class="browser tilt">
+            <div class="browser-bar"><i></i><i></i><i></i><span>synkli.com.au</span></div>
+            <div class="browser-shot"><img src="assets/shots/synkli.jpg" alt="Synkli website" loading="lazy" /></div>
+          </a>
+          <div class="project-info">
+            <span class="tag">Web &amp; Backend</span>
+            <h3>Synkli</h3>
+            <p>Practice management software for accountants, businesses, sole traders and individuals: teams, expenses, documents and client syncing in one place.</p>
+            <a class="link" href="https://synkli.com.au/" target="_blank" rel="noopener">Visit site <svg viewBox="0 0 24 24"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></a>
+          </div>
+        </article>
+
+        <article class="project web-card reveal" data-cat="web-backend">
+          <a href="https://app.careassure.com.au/" target="_blank" rel="noopener" class="browser tilt">
+            <div class="browser-bar"><i></i><i></i><i></i><span>app.careassure.com.au</span></div>
+            <div class="browser-shot"><img src="assets/shots/careassure.jpg" alt="CareAssure portal" loading="lazy" /></div>
+          </a>
+          <div class="project-info">
+            <span class="tag">Web &amp; Backend · Healthcare</span>
+            <h3>CareAssure</h3>
+            <p>Care management platform with separate admin and support-staff portals for jobs, participants, staff training courses and compliance documents.</p>
+            <a class="link" href="https://app.careassure.com.au/" target="_blank" rel="noopener">Open portal <svg viewBox="0 0 24 24"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></a>
+          </div>
+        </article>
+
+        <article class="project web-card reveal" data-cat="web-backend">
+          <a href="https://help.synkli.com.au/" target="_blank" rel="noopener" class="browser tilt">
+            <div class="browser-bar"><i></i><i></i><i></i><span>help.synkli.com.au</span></div>
+            <div class="browser-shot"><img src="assets/shots/synkli-help.jpg" alt="Synkli Knowledge Hub" loading="lazy" /></div>
+          </a>
+          <div class="project-info">
+            <span class="tag">Web &amp; Backend</span>
+            <h3>Synkli Knowledge Hub</h3>
+            <p>Help centre for Synkli users, with support articles, guides and product news.</p>
+            <a class="link" href="https://help.synkli.com.au/" target="_blank" rel="noopener">Visit site <svg viewBox="0 0 24 24"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></a>
+          </div>
+        </article>
+
+        <!-- Web only -->
+        <article class="project web-card reveal" data-cat="web">
+          <a href="https://thekalculators.com.au/" target="_blank" rel="noopener" class="browser tilt">
+            <div class="browser-bar"><i></i><i></i><i></i><span>thekalculators.com.au</span></div>
+            <div class="browser-shot"><img src="assets/shots/kalculators.jpg" alt="The Kalculators website" loading="lazy" /></div>
+          </a>
+          <div class="project-info">
+            <span class="tag">Web</span>
+            <h3>The Kalculators</h3>
+            <p>Website for an award-winning Adelaide accounting firm offering tax returns, bookkeeping, SMSF and business advisory, with consultation booking.</p>
+            <a class="link" href="https://thekalculators.com.au/" target="_blank" rel="noopener">Visit site <svg viewBox="0 0 24 24"><path d="M7 17 17 7m0 0H8m9 0v9"/></svg></a>
+          </div>
+        </article>
+
+        <!-- Mobile -->
+        <div class="apps-row">
+          <article class="project app-card reveal" data-cat="mobile">
+            <div class="app-phones">
+              <div class="mini-phone back"><img src="assets/apps/synkli-2.jpg" alt="" loading="lazy" /></div>
+              <div class="mini-phone front"><div class="slides" data-autoslide><img src="assets/apps/synkli-1.jpg" alt="Synkli app" loading="lazy" /><img src="assets/apps/synkli-3.jpg" alt="Synkli app" loading="lazy" /></div></div>
+            </div>
+            <div class="app-meta">
+              <img class="app-icon" src="assets/apps/synkli-icon.jpg" alt="Synkli icon" />
+              <div><h3>Synkli</h3><span class="tag">Finance · iOS &amp; Android</span></div>
+            </div>
+            <p>Receipt capture, expense tracking and a direct line to your accountant, built for busy small business owners.</p>
+            <a class="store" href="https://apps.apple.com/pk/app/synkli/id6479931845" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1-2.8-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small>Download on the</small>App Store</span></a>
+          </article>
+
+          <article class="project app-card reveal" data-cat="mobile">
+            <div class="app-phones">
+              <div class="mini-phone back"><img src="assets/apps/ventura-2.jpg" alt="" loading="lazy" /></div>
+              <div class="mini-phone front"><div class="slides" data-autoslide><img src="assets/apps/ventura-1.jpg" alt="Ventura app" loading="lazy" /><img src="assets/apps/ventura-3.jpg" alt="Ventura app" loading="lazy" /></div></div>
+            </div>
+            <div class="app-meta">
+              <img class="app-icon" src="assets/apps/ventura-icon.jpg" alt="Ventura icon" />
+              <div><h3>Ventura Travel</h3><span class="tag">Travel · iOS &amp; Android</span></div>
+            </div>
+            <p>App for travel coordinators and passengers: travel reports, photo uploads and everything needed on the trip.</p>
+            <a class="store" href="https://apps.apple.com/pk/app/ventura-travel-app/id1659651971" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1-2.8-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small>Download on the</small>App Store</span></a>
+          </article>
+
+          <article class="project app-card reveal" data-cat="mobile">
+            <div class="app-phones">
+              <div class="mini-phone back"><img src="assets/apps/ignite-2.jpg" alt="" loading="lazy" /></div>
+              <div class="mini-phone front"><div class="slides" data-autoslide><img src="assets/apps/ignite-1.jpg" alt="Ignite app" loading="lazy" /><img src="assets/apps/ignite-3.jpg" alt="Ignite app" loading="lazy" /></div></div>
+            </div>
+            <div class="app-meta">
+              <img class="app-icon" src="assets/apps/ignite-icon.jpg" alt="Ignite icon" />
+              <div><h3>Ignite | اجنايت</h3><span class="tag">Business · iOS &amp; Android</span></div>
+            </div>
+            <p>All-in-one business super app for managing operations, connecting with customers and growing a business.</p>
+            <a class="store" href="https://apps.apple.com/pk/app/ignite-%D8%A7%D8%AC%D9%86%D8%A7%D9%8A%D8%AA/id1641743448" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1-2.8-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small>Download on the</small>App Store</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section experience" id="experience">
+      <div class="section-head reveal">
+        <span class="eyebrow">04 — Experience</span>
+        <h2>Where I've <span class="gradient-text">made an impact</span></h2>
+      </div>
+      <div class="timeline" id="timeline">
+        <div class="timeline-line"><span id="timelineFill"></span></div>
+
+        <div class="t-item reveal">
+          <div class="t-dot"></div>
+          <div class="t-card glass">
+            <div class="t-top"><h3>Lead Software Engineer</h3><span class="t-date">Feb 2023 — Present</span></div>
+            <div class="t-company">The Kalculators</div>
+            <ul>
+              <li>Design and build feature-rich React Native apps with a focus on scalability, performance and smooth UX.</li>
+              <li>Built a modular app architecture with Redux and React Context.</li>
+              <li>Integrate and test REST and GraphQL APIs between the apps and backend systems.</li>
+              <li>Mentor junior developers and lead code reviews to raise code quality.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="t-item reveal">
+          <div class="t-dot"></div>
+          <div class="t-card glass">
+            <div class="t-top"><h3>Lead Software Engineer</h3><span class="t-date">Jan 2022 — Feb 2023</span></div>
+            <div class="t-company">Rex Solution</div>
+            <ul>
+              <li>Designed development strategies covering functional and non-functional requirements.</li>
+              <li>Built and maintained cross-platform React Native apps optimised for performance.</li>
+              <li>Validated API integrations with Swagger and Postman.</li>
+              <li>Set up debugging and testing workflows across environments and platforms.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="t-item reveal">
+          <div class="t-dot"></div>
+          <div class="t-card glass">
+            <div class="t-top"><h3>Software Engineer</h3><span class="t-date">Mar 2021 — Feb 2022</span></div>
+            <div class="t-company">Ignite Solution</div>
+            <ul>
+              <li>Developed Android and iOS apps with React Native from product requirements and designs.</li>
+              <li>Integrated RESTful APIs and third-party libraries; managed state with Redux and Context API.</li>
+              <li>Took part in code reviews and unit, integration and functional testing.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="t-item reveal">
+          <div class="t-dot"></div>
+          <div class="t-card glass">
+            <div class="t-top"><h3>BS Software Engineering</h3><span class="t-date">2015 — 2019</span></div>
+            <div class="t-company">Superior University</div>
+            <div class="certs">
+              <span>🏅 React Native Development · Ignite Solution</span>
+              <span>🏅 Advanced Mobile App Development · Rex Solution</span>
+              <span>🏅 State Management &amp; Performance · The Kalculators</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUME CTA -->
+    <section class="section resume-cta reveal">
+      <div class="cta-box">
+        <div class="cta-glow"></div>
+        <div class="cta-text">
+          <span class="eyebrow">Resume</span>
+          <h2>Want the full picture?</h2>
+          <p>A two-page PDF with my experience, skills, certifications and selected projects.</p>
+          <div class="hero-cta">
+            <a href="assets/Wazeer-Ahmad-Resume.pdf" download class="btn btn-primary magnetic"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg><span>Download PDF</span></a>
+            <a href="assets/Wazeer-Ahmad-Resume.pdf" target="_blank" class="btn btn-ghost magnetic"><span>Preview</span></a>
+          </div>
+        </div>
+        <a class="cta-paper" href="assets/Wazeer-Ahmad-Resume.pdf" target="_blank" aria-label="Preview resume">
+          <div class="paper p2"></div>
+          <div class="paper p1">
+            <div class="pp-side"><b>WA</b><i></i><i></i><i></i><i class="s"></i><i></i><i class="s"></i></div>
+            <div class="pp-main"><h5>Wazeer Ahmad</h5><small>Senior React Native Developer</small><i></i><i></i><i class="s"></i><i></i><i></i><i class="s"></i><i></i><i></i></div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="section-head center reveal">
+        <span class="eyebrow">05 — Contact</span>
+        <h2 class="big">Let's build something <span class="gradient-text">great together</span></h2>
+        <p class="muted">Have an app idea, a product to scale, or a role to fill? My inbox is open.</p>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-card reveal magnetic" href="mailto:wazirkhan250@gmail.com">
+          <span class="ci"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+          <small>Email</small><b>wazirkhan250@gmail.com</b>
+        </a>
+        <a class="contact-card reveal magnetic" href="tel:+923265159275">
+          <span class="ci"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <small>Phone / WhatsApp</small><b>+92 326 5159275</b>
+        </a>
+        <div class="contact-card reveal">
+          <span class="ci"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <small>Location</small><b>Lahore, Pakistan</b>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-big">WAZEER AHMAD</div>
+    <div class="footer-row">
+      <span>© <span id="year"></span> Wazeer Ahmad. Built with care.</span>
+      <a href="#home" class="to-top magnetic" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></svg></a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

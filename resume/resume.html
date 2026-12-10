@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Wazeer Ahmad — Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --ink:#0f172a; --muted:#475569; --soft:#64748b; --accent:#6d28d9; --accent2:#0891b2; --line:#e2e8f0; --side:#0f1629; }
+  html, body { font-family: 'Inter', sans-serif; color: var(--ink); font-size: 9.6pt; line-height: 1.5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; display: grid; grid-template-columns: 68mm 1fr; position: relative; overflow: hidden; }
+  .page + .page { page-break-before: always; }
+
+  /* Sidebar */
+  aside { background: var(--side); color: #cbd5e1; padding: 15mm 8mm 12mm 9mm; position: relative; }
+  aside::before { content:""; position:absolute; top:-40mm; right:-40mm; width:90mm; height:90mm; border-radius:50%; background: radial-gradient(circle, rgba(124,58,237,.55), transparent 65%); }
+  aside::after { content:""; position:absolute; bottom:-30mm; left:-30mm; width:80mm; height:80mm; border-radius:50%; background: radial-gradient(circle, rgba(6,182,212,.35), transparent 65%); }
+  aside > * { position: relative; z-index: 1; }
+  .mono { width: 26mm; height: 26mm; border-radius: 7mm; display:grid; place-items:center; font-family:'Sora'; font-weight:800; font-size: 22pt; color:#fff; background: linear-gradient(135deg,#7c3aed,#06b6d4); margin-bottom: 7mm; box-shadow: 0 6mm 14mm rgba(124,58,237,.35); }
+  aside h3 { font-family:'Sora'; font-size: 8.5pt; letter-spacing: .18em; text-transform: uppercase; color:#fff; margin: 7mm 0 3mm; display:flex; align-items:center; gap:2.5mm; }
+  aside h3::after { content:""; flex:1; height:1px; background: linear-gradient(90deg, rgba(255,255,255,.35), transparent); }
+  .contact li { list-style:none; display:flex; gap:2.5mm; align-items:flex-start; margin-bottom: 2.4mm; font-size: 8.6pt; word-break: break-word; }
+  .contact svg { width: 3.6mm; height: 3.6mm; flex-shrink:0; margin-top: .6mm; stroke: #a78bfa; }
+  .contact a { color:#e2e8f0; text-decoration:none; }
+  .skill-group { margin-bottom: 3.2mm; }
+  .skill-group b { display:block; color:#fff; font-size: 8.4pt; font-weight:600; margin-bottom: 1.4mm; }
+  .chips { display:flex; flex-wrap:wrap; gap: 1.3mm; }
+  .chips span { font-size: 7.6pt; padding: .7mm 2.2mm; border-radius: 10mm; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); color:#e2e8f0; }
+  .cert { margin-bottom: 3mm; }
+  .cert b { color:#fff; font-size: 8.4pt; font-weight:600; display:block; line-height:1.35; }
+  .cert small { color:#94a3b8; font-size: 7.6pt; }
+  .edu b { color:#fff; display:block; font-size: 8.6pt; }
+  .edu small { color:#94a3b8; font-size: 7.8pt; display:block; }
+
+  /* Main */
+  main { padding: 15mm 12mm 12mm 11mm; }
+  header h1 { font-family:'Sora'; font-size: 27pt; line-height: 1.05; letter-spacing: -.02em; }
+  header h1 span { background: linear-gradient(90deg,#6d28d9,#0891b2); -webkit-background-clip:text; background-clip:text; color: transparent; }
+  header .role { margin-top: 2mm; font-weight:600; color: var(--accent); font-size: 11pt; letter-spacing: .02em; }
+  header .stats { display:flex; gap: 3mm; margin-top: 5mm; }
+  header .stats div { flex:1; border:1px solid var(--line); border-radius: 3mm; padding: 2.4mm 3mm; background: linear-gradient(180deg,#faf5ff,#fff); }
+  header .stats b { font-family:'Sora'; font-size: 13pt; color: var(--accent); display:block; line-height:1.1; }
+  header .stats small { color: var(--soft); font-size: 7.4pt; text-transform: uppercase; letter-spacing:.08em; }
+  section { margin-top: 6.5mm; }
+  section > h2 { font-family:'Sora'; font-size: 10pt; letter-spacing: .16em; text-transform: uppercase; color: var(--ink); display:flex; align-items:center; gap: 3mm; margin-bottom: 3mm; }
+  section > h2::before { content:""; width: 5mm; height: 1.2mm; border-radius: 1mm; background: linear-gradient(90deg,#7c3aed,#06b6d4); }
+  .summary { color: var(--muted); text-align: left; }
+  .job { position: relative; padding-left: 5mm; margin-bottom: 4.5mm; border-left: 1.5px solid var(--line); }
+  .job::before { content:""; position:absolute; left: -1.9mm; top: 1mm; width: 3.2mm; height: 3.2mm; border-radius:50%; background:#fff; border: 2px solid var(--accent); }
+  .job-head { display:flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+  .job-head h4 { font-size: 10.4pt; font-weight:700; }
+  .job-head .date { font-size: 7.8pt; font-weight:600; color: var(--accent2); background:#ecfeff; padding: .5mm 2mm; border-radius: 2mm; white-space: nowrap; }
+  .company { color: var(--accent); font-weight: 600; font-size: 9pt; margin-bottom: 1.2mm; }
+  .job ul { padding-left: 4mm; color: var(--muted); }
+  .job li { margin-bottom: .7mm; }
+  .job li::marker { color: var(--accent); }
+  .projects { display:grid; grid-template-columns: 1fr 1fr; gap: 2.6mm; }
+  .proj { border:1px solid var(--line); border-radius: 2.6mm; padding: 2.6mm 3mm; break-inside: avoid; }
+  .proj b { display:block; font-size: 9.2pt; }
+  .proj .tag { font-size: 7pt; font-weight:600; text-transform: uppercase; letter-spacing:.08em; color: var(--accent2); }
+  .proj p { color: var(--muted); font-size: 8.2pt; line-height: 1.4; margin-top: .6mm; }
+  .proj a { color: var(--accent); font-size: 7.8pt; text-decoration: none; word-break: break-all; }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<div class="page">
+  <aside>
+    <div class="mono">WA</div>
+
+    <h3>Contact</h3>
+    <ul class="contact">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+923265159275">+92 326 5159275</a></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><a href="mailto:wazirkhan250@gmail.com">wazirkhan250@gmail.com</a></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Lahore, Pakistan</li>
+    </ul>
+
+    <h3>Skills</h3>
+    <div class="skill-group"><b>Mobile</b><div class="chips"><span>React Native</span><span>Expo</span><span>React Navigation</span><span>iOS</span><span>Android</span></div></div>
+    <div class="skill-group"><b>State Management</b><div class="chips"><span>Redux</span><span>React Query</span><span>Context API</span></div></div>
+    <div class="skill-group"><b>APIs</b><div class="chips"><span>REST</span><span>GraphQL</span><span>Axios</span><span>Postman</span><span>Swagger</span></div></div>
+    <div class="skill-group"><b>Data</b><div class="chips"><span>Firebase</span><span>SQLite</span><span>Realm</span></div></div>
+    <div class="skill-group"><b>CI / CD</b><div class="chips"><span>Jenkins</span><span>GitHub Actions</span><span>Bitrise</span></div></div>
+    <div class="skill-group"><b>Languages</b><div class="chips"><span>JavaScript</span><span>TypeScript</span></div></div>
+    <div class="skill-group"><b>Process</b><div class="chips"><span>Scrum</span><span>Kanban</span><span>Agile</span></div></div>
+
+    <h3>Certifications</h3>
+    <div class="cert"><b>React Native Development</b><small>In-house Training — Ignite Solution</small></div>
+    <div class="cert"><b>Advanced Mobile App Development with React Native</b><small>Rex Solution</small></div>
+    <div class="cert"><b>State Management &amp; Performance Optimization in React Native</b><small>The Kalculators</small></div>
+
+    <h3>Education</h3>
+    <div class="edu"><b>BS Software Engineering</b><small>Superior University, Lahore</small><small>2015 – 2019</small></div>
+  </aside>
+
+  <main>
+    <header>
+      <h1>Wazeer <span>Ahmad</span></h1>
+      <div class="role">Senior React Native Developer</div>
+      <div class="stats">
+        <div><b>5+</b><small>Years experience</small></div>
+        <div><b>7</b><small>Live products</small></div>
+        <div><b>4</b><small>Industries</small></div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Profile</h2>
+      <p class="summary">Senior React Native Developer with 5+ years of experience building cross-platform mobile applications in the healthcare, finance, e-commerce and banking domains. I design, build and maintain apps with a strong focus on user experience, performance and scalability. I work well with cross-functional teams in fast-paced, compliance-driven environments, and I care about security, reliable functionality and industry standards.</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="job">
+        <div class="job-head"><h4>Lead Software Engineer</h4><span class="date">Feb 2023 — Present</span></div>
+        <div class="company">The Kalculators</div>
+        <ul>
+          <li>Designed and built feature-rich React Native applications with a focus on scalability, performance and a smooth user experience.</li>
+          <li>Built a scalable app architecture using modular design patterns and state management with Redux and React Context.</li>
+          <li>Integrated and tested REST and GraphQL APIs for reliable communication between the apps and backend systems.</li>
+          <li>Wrote and reviewed efficient, reusable code that covers edge cases, keeping the apps robust.</li>
+          <li>Took part in sprint planning, prioritisation and releases to deliver features on time.</li>
+          <li>Mentored junior developers and worked with cross-functional teams to raise code quality.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head"><h4>Lead Software Engineer</h4><span class="date">Jan 2022 — Feb 2023</span></div>
+        <div class="company">Rex Solution</div>
+        <ul>
+          <li>Designed development strategies covering both functional and non-functional requirements.</li>
+          <li>Built and maintained cross-platform React Native apps optimised for performance and scalability.</li>
+          <li>Integrated and validated APIs with Swagger and Postman for smooth app-to-backend communication.</li>
+          <li>Set up efficient debugging and testing workflows to keep quality high across environments and platforms.</li>
+          <li>Took part in Agile ceremonies and worked with other teams to improve development processes.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head"><h4>Software Engineer</h4><span class="date">Mar 2021 — Feb 2022</span></div>
+        <div class="company">Ignite Solution</div>
+        <ul>
+          <li>Developed cross-platform Android and iOS applications with React Native from product requirements and designs.</li>
+          <li>Integrated RESTful APIs and third-party libraries; managed app state with Redux and Context API.</li>
+          <li>Took part in code reviews, debugging, and unit, integration and functional testing to keep quality high.</li>
+          <li>Worked with designers and product managers to deliver smooth experiences across devices.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+  <aside>
+    <div class="mono">WA</div>
+    <h3>Core Strengths</h3>
+    <div class="cert"><b>Cross-platform architecture</b><small>Modular, scalable React Native codebases</small></div>
+    <div class="cert"><b>Performance optimisation</b><small>Fast startup, smooth lists, efficient state</small></div>
+    <div class="cert"><b>API integration</b><small>REST &amp; GraphQL, validation with Postman</small></div>
+    <div class="cert"><b>Release management</b><small>App Store &amp; Play Store, CI/CD pipelines</small></div>
+    <div class="cert"><b>Team leadership</b><small>Mentoring, code reviews, Agile delivery</small></div>
+    <h3>Domains</h3>
+    <div class="chips"><span>Healthcare</span><span>Finance</span><span>Accounting</span><span>E-commerce</span><span>Banking</span><span>Travel</span></div>
+  </aside>
+  <main>
+    <section style="margin-top:0">
+      <h2>Selected Projects</h2>
+      <div class="projects">
+        <div class="proj"><span class="tag">Web &amp; Backend</span><b>Synkli</b><p>Practice management software for accountants, businesses, sole traders and individuals.</p><a href="https://synkli.com.au/">synkli.com.au</a></div>
+        <div class="proj"><span class="tag">Web &amp; Backend</span><b>CareAssure</b><p>Care management portal for admins and support staff: jobs, participants, courses and documents.</p><a href="https://app.careassure.com.au/">app.careassure.com.au</a></div>
+        <div class="proj"><span class="tag">Web &amp; Backend</span><b>Synkli Knowledge Hub</b><p>Help centre with support articles, guides and product news.</p><a href="https://help.synkli.com.au/">help.synkli.com.au</a></div>
+        <div class="proj"><span class="tag">Web</span><b>The Kalculators</b><p>Website for an award-winning Adelaide accounting, tax and bookkeeping firm.</p><a href="https://thekalculators.com.au/">thekalculators.com.au</a></div>
+        <div class="proj"><span class="tag">iOS &amp; Android</span><b>Synkli — Mobile App</b><p>Finance app for small businesses: receipt capture, expenses and a direct line to the accountant.</p><a href="https://apps.apple.com/pk/app/synkli/id6479931845">App Store · id6479931845</a></div>
+        <div class="proj"><span class="tag">iOS &amp; Android</span><b>Ventura Travel App</b><p>App for travel coordinators and passengers: travel reports, photo uploads and trip details.</p><a href="https://apps.apple.com/pk/app/ventura-travel-app/id1659651971">App Store · id1659651971</a></div>
+        <div class="proj"><span class="tag">iOS &amp; Android</span><b>Ignite Super App</b><p>All-in-one business platform for managing operations, connecting with customers and growing a business.</p><a href="https://apps.apple.com/pk/app/ignite-%D8%A7%D8%AC%D9%86%D8%A7%D9%8A%D8%AA/id1641743448">App Store · id1641743448</a></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+</body>
+</html>
