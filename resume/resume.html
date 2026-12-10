@@ -19,6 +19,8 @@
   aside::after { content:""; position:absolute; bottom:-30mm; left:-30mm; width:80mm; height:80mm; border-radius:50%; background: radial-gradient(circle, rgba(6,182,212,.35), transparent 65%); }
   aside > * { position: relative; z-index: 1; }
   .mono { width: 26mm; height: 26mm; border-radius: 7mm; display:grid; place-items:center; font-family:'Sora'; font-weight:800; font-size: 22pt; color:#fff; background: linear-gradient(135deg,#7c3aed,#06b6d4); margin-bottom: 7mm; box-shadow: 0 6mm 14mm rgba(124,58,237,.35); }
+  .photo { width: 40mm; height: 40mm; border-radius: 50%; padding: 1.2mm; background: linear-gradient(135deg,#7c3aed,#06b6d4); margin: 0 auto 6mm; box-shadow: 0 6mm 16mm rgba(124,58,237,.4); }
+  .photo img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: 50% 15%; filter: contrast(1.06) saturate(.92); border: 1mm solid #0f1629; }
   aside h3 { font-family:'Sora'; font-size: 8.5pt; letter-spacing: .18em; text-transform: uppercase; color:#fff; margin: 7mm 0 3mm; display:flex; align-items:center; gap:2.5mm; }
   aside h3::after { content:""; flex:1; height:1px; background: linear-gradient(90deg, rgba(255,255,255,.35), transparent); }
   .contact li { list-style:none; display:flex; gap:2.5mm; align-items:flex-start; margin-bottom: 2.4mm; font-size: 8.6pt; word-break: break-word; }
@@ -69,7 +71,7 @@
 <!-- PAGE 1 -->
 <div class="page">
   <aside>
-    <div class="mono">WA</div>
+    <div class="photo"><img src="../assets/profile.jpg" alt="Wazeer Ahmad"></div>
 
     <h3>Contact</h3>
     <ul class="contact">

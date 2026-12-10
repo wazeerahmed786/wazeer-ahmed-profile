@@ -115,6 +115,7 @@
     filterBtns.forEach((b) => b.classList.remove('active'));
     btn.classList.add('active');
     moveGlider(btn);
+    btn.parentElement.scrollTo({ left: btn.offsetLeft - 20, behavior: 'smooth' });
     const f = btn.dataset.f;
     $$('.project').forEach((p) => {
       const show = f === 'all' || p.dataset.cat === f;
